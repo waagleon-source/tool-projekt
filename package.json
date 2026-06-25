@@ -1,0 +1,24 @@
+{
+  "name": "tool-projekt",
+  "version": "1.0.0",
+  "description": "Mein Tooling-Projekt aus dem Praktikum",
+  "type": "module",
+  "keywords": [],
+  "author": "Leon Waag",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest",
+    "test:run": "vitest run",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.5.0",
+    "globals": "^17.7.0",
+    "vitest": "^4.1.9"
+  }
+}
